@@ -1,0 +1,2 @@
+2024-03-04 14:32:33.111 +03:00 [INF] Clinic Management System API Has been Launched Successfully
+2024-03-04 14:33:06.386 +03:00 [INF] Clinic Management System API Has been Launched Successfully
